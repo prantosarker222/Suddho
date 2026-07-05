@@ -1,0 +1,130 @@
+{
+  "descriptionPreviewViewModel": {
+    "description": {
+      "content": "MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality! "
+    },
+    "maxLines": 2,
+    "truncationText": {
+      "content": "...more",
+      "styleRuns": [
+        {
+          "startIndex": 0,
+          "length": 7,
+          "weight": 500
+        }
+      ]
+    },
+    "alwaysShowTruncationText": true,
+    "rendererContext": {
+      "loggingContext": {
+        "loggingDirectives": {
+          "trackingParams": "CBsQr_4KIhMIlbm-nemflQMVqAZcAB08gQqU",
+          "visibility": {
+            "types": "12"
+          }
+        }
+      },
+      "accessibilityContext": {
+        "label": "Description. MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Elec...tap for more."
+      },
+      "commandContext": {
+        "onTap": {
+          "innertubeCommand": {
+            "clickTrackingParams": "CBsQr_4KIhMIlbm-nemflQMVqAZcAB08gQqUygEEzI2GNg==",
+            "showEngagementPanelEndpoint": {
+              "engagementPanel": {
+                "engagementPanelSectionListRenderer": {
+                  "header": {
+                    "engagementPanelTitleHeaderRenderer": {
+                      "title": {
+                        "simpleText": "Marques Brownlee"
+                      },
+                      "visibilityButton": {
+                        "buttonRenderer": {
+                          "style": "STYLE_DEFAULT",
+                          "size": "SIZE_DEFAULT",
+                          "isDisabled": false,
+                          "icon": {
+                            "iconType": "CLOSE"
+                          },
+                          "accessibility": {
+                            "label": "Close"
+                          },
+                          "trackingParams": "CB8Q8FsiEwiVub6d6Z-VAxWoBlwAHTyBCpQ=",
+                          "accessibilityData": {
+                            "accessibilityData": {
+                              "label": "Close"
+                            }
+                          },
+                          "command": {
+                            "clickTrackingParams": "CB8Q8FsiEwiVub6d6Z-VAxWoBlwAHTyBCpTKAQTMjYY2",
+                            "changeEngagementPanelVisibilityAction": {
+                              "targetId": "6c360948-0000-213c-a2ff-10d9a21403c3",
+                              "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+                            }
+                          }
+                        }
+                      },
+                      "trackingParams": "CBwQ040EIhMIlbm-nemflQMVqAZcAB08gQqU"
+                    }
+                  },
+                  "content": {
+                    "sectionListRenderer": {
+                      "contents": [
+                        {
+                          "itemSectionRenderer": {
+                            "contents": [
+                              {
+                                "continuationItemRenderer": {
+                                  "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+                                  "continuationEndpoint": {
+                                    "clickTrackingParams": "CB4Quy8YACITCJW5vp3pn5UDFagGXAAdPIEKlMoBBMyNhjY=",
+                                    "commandMetadata": {
+                                      "webCommandMetadata": {
+                                        "sendPost": true,
+                                        "apiUrl": "/youtubei/v1/browse"
+                                      }
+                                    },
+                                    "continuationCommand": {
+                                      "token": "4qmFsgJgEhhVQ0JKeWNzbWR1dllFTDgzUl9VNEpyaVEaRDhnWXJHaW1hQVNZS0pEWmpNell3T1RRNUxUQXdNREF0TWpFell5MWhNbVptTFRFd1pEbGhNakUwTUROak13JTNEJTNE",
+                                      "request": "CONTINUATION_REQUEST_TYPE_BROWSE"
+                                    }
+                                  }
+                                }
+                              }
+                            ],
+                            "trackingParams": "CB4Quy8YACITCJW5vp3pn5UDFagGXAAdPIEKlA==",
+                            "sectionIdentifier": "6c360949-0000-213c-a2ff-10d9a21403c3",
+                            "targetId": "6c360949-0000-213c-a2ff-10d9a21403c3"
+                          }
+                        }
+                      ],
+                      "trackingParams": "CB0Qui8iEwiVub6d6Z-VAxWoBlwAHTyBCpQ=",
+                      "scrollPaneStyle": {
+                        "scrollable": true
+                      }
+                    }
+                  },
+                  "targetId": "6c360948-0000-213c-a2ff-10d9a21403c3",
+                  "identifier": {
+                    "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+                    "tag": "6c360948-0000-213c-a2ff-10d9a21403c3"
+                  }
+                }
+              },
+              "identifier": {
+                "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+                "tag": "6c360948-0000-213c-a2ff-10d9a21403c3"
+              },
+              "engagementPanelPresentationConfigs": {
+                "engagementPanelPopupPresentationConfig": {
+                  "popupType": "PANEL_POPUP_TYPE_DIALOG"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

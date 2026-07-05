@@ -1,0 +1,7 @@
+/* Custom styling integrated inside React components and index.css for optimal loading */
+.min-h-screen {
+  min-height: 100vh;
+}
+.bg-cream {
+  background-color: #FDFAF3;
+}
